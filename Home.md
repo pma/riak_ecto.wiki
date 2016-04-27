@@ -1,4 +1,4 @@
 # Page index
 
-- [riak_ecto examples](riak_ecto examples)
+- [Examples](Examples)
 These are examples about how to run query in riak_ecto.
